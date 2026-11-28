@@ -22,7 +22,6 @@ const countries = {
     Polar: [],
 };
 
-
 const STORAGE_KEY = "countries_data";
 
 // Initialize Application
@@ -62,6 +61,30 @@ const STORAGE_KEY = "countries_data";
         `;
     }
 })();
+
+document.querySelector("#all-regions").addEventListener("click", () => {
+	renderCountries("All");
+})
+
+document.querySelector("#Africa").addEventListener("click", () => {
+	renderCountries("Africa");
+})
+
+document.querySelector("#Americas").addEventListener("click", () => {
+	renderCountries("Americas");
+})
+
+document.querySelector("#Asia").addEventListener("click", () => {
+	renderCountries("Asia");
+})
+
+document.querySelector("#Europe").addEventListener("click", () => {
+	renderCountries("Europe");
+})
+
+document.querySelector("#Oceania").addEventListener("click", () => {
+	renderCountries("Oceania");
+})
 
 // Fetch Countries
 async function getCountriesData() {
